@@ -37,5 +37,5 @@ Fully supports multi-byte languages, including Japanese, Simplified and Traditio
 **- Versatile Group Permissions System**
 Powerful and user-friendly permissions system which enables administrators to set permissions by group.
 
-****- Theme-based skinnable interface****
+**- Theme-based skinnable interface**
 XOOPS is driven by a powerful theme system. Both admins and users can change the look of the entire web site with just a click of a mouse. There are also over 1000 themes available for download!
